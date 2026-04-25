@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+.venv-ha/
+venv/
+env/
+
+# Test / coverage artefacts
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# HA dev runtime
+.homeassistant-dev/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local development environment (not for publication)
+demo/
+scripts/
+
+# Internal AI-assisted development documents (not for publication)
+docs/

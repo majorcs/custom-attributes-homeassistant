@@ -1,0 +1,69 @@
+set:
+  name: Set custom attribute
+  description: Store a key/value pair for an entity. The value is always stored as a string.
+  fields:
+    entity_id:
+      name: Entity ID
+      description: The entity to attach the attribute to.
+      required: true
+      selector:
+        entity: {}
+    key:
+      name: Key
+      description: Attribute name.
+      required: true
+      selector:
+        text: {}
+    value:
+      name: Value
+      description: Attribute value (stored as a string).
+      required: true
+      selector:
+        text: {}
+
+get:
+  name: Get custom attribute(s)
+  description: >
+    Return the value of a specific key, or all attributes for an entity.
+    Omit 'key' to retrieve all stored attributes.
+  fields:
+    entity_id:
+      name: Entity ID
+      description: The entity to query.
+      required: true
+      selector:
+        entity: {}
+    key:
+      name: Key
+      description: Attribute name to retrieve. Omit to get all.
+      required: false
+      selector:
+        text: {}
+
+delete:
+  name: Delete custom attribute
+  description: Remove a single key from an entity's custom attributes.
+  fields:
+    entity_id:
+      name: Entity ID
+      description: The entity to modify.
+      required: true
+      selector:
+        entity: {}
+    key:
+      name: Key
+      description: Attribute name to remove.
+      required: true
+      selector:
+        text: {}
+
+clear_entity:
+  name: Clear all custom attributes
+  description: Remove all custom attributes stored for an entity and delete its virtual sensor.
+  fields:
+    entity_id:
+      name: Entity ID
+      description: The entity to clear.
+      required: true
+      selector:
+        entity: {}

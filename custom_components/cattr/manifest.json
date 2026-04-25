@@ -1,0 +1,14 @@
+{
+  "domain": "cattr",
+  "name": "Custom Attributes",
+  "version": "2026.04.25.1",
+  "config_flow": true,
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "documentation": "https://github.com/majorcs/custom-attributes-homeassistant",
+  "issue_tracker": "https://github.com/majorcs/custom-attributes-homeassistant/issues",
+  "codeowners": ["@majorcs"],
+  "requirements": [],
+  "dependencies": [],
+  "single_config_entry": true
+}

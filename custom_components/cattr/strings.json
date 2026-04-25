@@ -1,0 +1,27 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Set up Custom Attributes",
+        "description": "Custom Attributes adds persistent key/value metadata to any entity. No configuration is required — just confirm to enable the integration."
+      }
+    },
+    "abort": {
+      "already_configured": "Custom Attributes is already configured.",
+      "single_instance_allowed": "Only a single instance of Custom Attributes is allowed."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Custom Attributes options",
+        "data": {
+          "show_sensors": "Show sensor entities in the UI"
+        },
+        "data_description": {
+          "show_sensors": "When enabled, a companion sensor entity (sensor.cattr_*) is visible in dashboards and entity lists for each tracked entity. Disable to keep cattr metadata accessible only via automations and scripts."
+        }
+      }
+    }
+  }
+}
